@@ -4,7 +4,6 @@
 {"t":1787943028,"send":1432,"open_u":870,"open_t":1709,"click_u":467,"click_t":1062,"hb":9,"sb":4,"unsub":2,"ulc":650}
 {"t":1788040145,"send":1534,"open_u":940,"open_t":1846,"click_u":506,"click_t":1165,"hb":9,"sb":4,"unsub":3,"ulc":704}
 {"t":1788132976,"send":1668,"open_u":1035,"open_t":2020,"click_u":554,"click_t":1317,"hb":9,"sb":4,"unsub":3,"ulc":776}
-{"t":1788185267,"send":1730,"open_u":1075,"open_t":2103,"click_u":575,"click_t":1377,"hb":9,"sb":5,"unsub":3,"ulc":806}
 {"t":1788220560,"send":1762,"open_u":1101,"open_t":2162,"click_u":595,"click_t":1426,"hb":9,"sb":5,"unsub":3,"ulc":832}
 {"t":1788240041,"send":1770,"open_u":1105,"open_t":2176,"click_u":598,"click_t":1433,"hb":9,"sb":5,"unsub":3,"ulc":837}
 {"t":1788257738,"send":1814,"open_u":1127,"open_t":2226,"click_u":613,"click_t":1468,"hb":9,"sb":5,"unsub":3,"ulc":855}
@@ -271,7 +270,6 @@
 {"t":1794098792,"send":4800,"open_u":3137,"open_t":7469,"click_u":1775,"click_t":5018,"hb":25,"sb":16,"unsub":9,"ulc":2491}
 {"t":1794123019,"send":4800,"open_u":3137,"open_t":7469,"click_u":1775,"click_t":5018,"hb":25,"sb":16,"unsub":9,"ulc":2491}
 {"t":1794151379,"send":4800,"open_u":3138,"open_t":7471,"click_u":1775,"click_t":5018,"hb":25,"sb":16,"unsub":9,"ulc":2491}
-{"t":1794167444,"send":4800,"open_u":3138,"open_t":7472,"click_u":1775,"click_t":5018,"hb":25,"sb":16,"unsub":9,"ulc":2491}
 {"t":1794181738,"send":4800,"open_u":3138,"open_t":7472,"click_u":1775,"click_t":5018,"hb":25,"sb":16,"unsub":9,"ulc":2491}
 {"t":1794207223,"send":4800,"open_u":3138,"open_t":7472,"click_u":1775,"click_t":5018,"hb":25,"sb":16,"unsub":9,"ulc":2491}
 {"t":1794245995,"send":4800,"open_u":3138,"open_t":7474,"click_u":1775,"click_t":5019,"hb":25,"sb":16,"unsub":9,"ulc":2491}
@@ -338,3 +336,4 @@
 {"t":1795918761,"send":4800,"open_u":3143,"open_t":7523,"click_u":1778,"click_t":5035,"hb":25,"sb":16,"unsub":9,"ulc":2494}
 {"t":1795948882,"send":4800,"open_u":3143,"open_t":7523,"click_u":1778,"click_t":5035,"hb":25,"sb":16,"unsub":9,"ulc":2494}
 {"t":1795980351,"send":4800,"open_u":3143,"open_t":7523,"click_u":1778,"click_t":5035,"hb":25,"sb":16,"unsub":9,"ulc":2494}
+{"t":1796004104,"send":4800,"open_u":3143,"open_t":7525,"click_u":1778,"click_t":5035,"hb":25,"sb":16,"unsub":9,"ulc":2494}
