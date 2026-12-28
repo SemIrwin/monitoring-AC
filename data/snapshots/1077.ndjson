@@ -15,8 +15,6 @@
 {"t":1790463551,"send":4289,"open_u":2058,"open_t":3314,"click_u":498,"click_t":1229,"hb":0,"sb":2,"unsub":2,"ulc":638}
 {"t":1790547682,"send":4289,"open_u":2059,"open_t":3324,"click_u":498,"click_t":1229,"hb":0,"sb":2,"unsub":2,"ulc":638}
 {"t":1790633354,"send":4289,"open_u":2062,"open_t":3337,"click_u":499,"click_t":1230,"hb":0,"sb":2,"unsub":2,"ulc":639}
-{"t":1790671369,"send":4289,"open_u":2062,"open_t":3341,"click_u":499,"click_t":1230,"hb":0,"sb":2,"unsub":2,"ulc":639}
-{"t":1790697571,"send":4289,"open_u":2063,"open_t":3344,"click_u":499,"click_t":1230,"hb":0,"sb":2,"unsub":2,"ulc":639}
 {"t":1790715252,"send":4289,"open_u":2064,"open_t":3347,"click_u":499,"click_t":1230,"hb":0,"sb":2,"unsub":2,"ulc":639}
 {"t":1790728459,"send":4289,"open_u":2064,"open_t":3348,"click_u":499,"click_t":1230,"hb":0,"sb":2,"unsub":2,"ulc":639}
 {"t":1790751072,"send":4289,"open_u":2064,"open_t":3352,"click_u":499,"click_t":1230,"hb":0,"sb":2,"unsub":2,"ulc":639}
@@ -311,3 +309,4 @@
 {"t":1798412325,"send":4289,"open_u":2091,"open_t":3490,"click_u":501,"click_t":1242,"hb":0,"sb":2,"unsub":2,"ulc":642}
 {"t":1798426660,"send":4289,"open_u":2091,"open_t":3490,"click_u":501,"click_t":1242,"hb":0,"sb":2,"unsub":2,"ulc":642}
 {"t":1798458927,"send":4289,"open_u":2091,"open_t":3490,"click_u":501,"click_t":1242,"hb":0,"sb":2,"unsub":2,"ulc":642}
+{"t":1798497900,"send":4289,"open_u":2091,"open_t":3491,"click_u":501,"click_t":1242,"hb":0,"sb":2,"unsub":2,"ulc":642}
